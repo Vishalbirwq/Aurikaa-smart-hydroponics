@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AURIKAA: Smart Hydroponics Control",
+  "description": "An application to connect to an STM32 hydroponics system, display real-time data, allow control inputs, and provide AI-powered guidance for plant growth.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
